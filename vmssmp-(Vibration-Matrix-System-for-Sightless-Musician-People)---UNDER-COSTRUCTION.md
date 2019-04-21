@@ -7,7 +7,7 @@ in this point insert a link to yours three years graduation project (ye, vi must
 
 ![VMSSMP-001](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-001.jpeg)
 
-![VMSSMP-002.jpg](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/progetto-VMSSMP-002.jpeg)
+![VMSSMP-002](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-002.jpeg)
 
 
  
