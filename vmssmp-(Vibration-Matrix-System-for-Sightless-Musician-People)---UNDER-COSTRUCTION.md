@@ -5,7 +5,9 @@
 # once upon a time 
 in this point insert a link to yours three years graduation project (ye, vi must make a project also for this.. :-) )
 
-![progetto-VMSSMP-001.jpg](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/progetto-VMSSMP-001.jpeg)
+![VMSSMP-001](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-001.jpeg)
+
+![VMSSMP-002.jpg](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/progetto-VMSSMP-002.jpeg)
 
 
  
