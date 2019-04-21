@@ -9,5 +9,5 @@ in this point insert a link to yours three years graduation project (ye, vi must
 
 ![VMSSMP-002](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-002.jpeg)
 
-
+![VMSSMP-003](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-003.jpeg)
  
