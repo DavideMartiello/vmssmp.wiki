@@ -10,6 +10,10 @@ After classical studies he attended the Triennium of Jazz Guitar, graduating wit
 ### The project
 Vibration Matrix System for Sightless Musician People) is a an electronic system for transmitting the movements of an orchestra director to a matrix of 7 X 7 vibration motors (in practice the same ones used in mobile phones to obtain on-call vibration functions) installed on the chest of the blind musician.
 
+### the prototype
+below you can see the photos of the initial phases of construction of the matrix
+
+
 ![VMSSMP-001](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-001.jpeg)
 
 ![VMSSMP-002](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-002.jpeg)
