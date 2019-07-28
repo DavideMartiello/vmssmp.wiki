@@ -1,4 +1,4 @@
-# Welcome to the VMSSMP wiki!
+# Welcome to the VMSSMP project!
 
 ## VMSSMP
 ## Vibration Matrix System for Sightless Musician People) is a an electronic system for transmitting the movements of an orchestra director to a matrix of 7 X 7 vibration motors installed on the chest of the blind musician.
