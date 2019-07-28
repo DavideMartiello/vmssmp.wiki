@@ -1,8 +1,9 @@
-# Welcome to the vmssmp wiki!
+# Welcome to the VMSSMP wiki!
 
-## VMSSMP : Vibration Matrix System for Sightless Musician People) is a an electronic system for transmitting the movements of an orchestra director to a matrix of 7 X 7 vibration motors installed on the chest of the blind musician.
+## VMSSMP
+## Vibration Matrix System for Sightless Musician People) is a an electronic system for transmitting the movements of an orchestra director to a matrix of 7 X 7 vibration motors installed on the chest of the blind musician.
 
-# The author - Davide Martiello
+### About the author
 Davide Martiello was born in Montevarchi (Italy) May 4, 1992. He moved to Florence,he studies guitar with M ° Livio Guardi, at the Athaeneum Musicale Fiorentino, in Florence.
 After classical studies he attended the Triennium of Jazz Guitar, graduating with M ° Umberto Florentine, and subsequently enrolled in the Biennium of Music and New Technologies, graduating (full marks and academic mention)  with Maestro Marco Ligabue, with a thesis on communication between new ones blind technologies and musicians in the field of contemporary music.
  
