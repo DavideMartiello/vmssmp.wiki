@@ -12,15 +12,8 @@ Vibration Matrix System for Sightless Musician People) is a an electronic system
 
 ### the prototype
 below you can see the photos of the initial phases of construction of the matrix
-![matrice-00-costruzione-frontale-x-vmssmp](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/matrice-00-costruzione-frontale-x-vmssmp.png)
 
-
-
-
-
-![VMSSMP-001](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-001.jpeg)
-
-![VMSSMP-002](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-002.jpeg)
+![matrice-00-costruzione-frontale-x-vmssmp](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/matrice-00-costruzione-frontale-x-vmssmp.png)![VMSSMP-002](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-002.jpeg)
 
 ![VMSSMP-003](https://github.com/DavideMartiello/vmssmp/blob/master/vmssmp-image/VMSSMP-003.jpeg)
  
